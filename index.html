@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050608" />
+    <meta
+      name="description"
+      content="Portfolio de Victor Reynoso (@numedev) — Software Developer especializado en HTML, CSS, Python, React Native y Expo."
+    />
+    <title>NUMEDEV — Victor Reynoso | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient-glow"></div>
+      <div class="ambient-grid"></div>
+      <div class="ambient-scan"></div>
+      <span class="ambient-node" style="top: 24%; left: 12%"></span>
+      <span
+        class="ambient-node"
+        style="top: 60%; right: 14%; animation-delay: 2.3s"
+      ></span>
+      <span
+        class="ambient-node"
+        style="top: 40%; right: 28%; animation-delay: 4.1s; width: 3px; height: 3px"
+      ></span>
+      <div class="ambient-topline"></div>
+    </div>
+
+    <div class="app-shell">
+      <header class="header">
+        <div class="container header-inner">
+          <button
+            type="button"
+            class="brand-btn"
+            data-nav="dashboard"
+            aria-label="numedev — Ir al Dashboard"
+            data-i18n-aria="brandLabel"
+          >
+            <span class="numedev-logo">
+              <img
+                class="numedev-mark"
+                src="assets/images/numedev.png"
+                alt=""
+                width="38"
+                height="34"
+                aria-hidden="true"
+              />
+              <span class="numedev-wordmark" style="font-size: 21px">
+                <span class="nume">nume</span><span class="dev">dev</span>
+              </span>
+            </span>
+          </button>
+
+          <nav class="nav-desktop" aria-label="Navegación principal" data-i18n-aria="mainNavigation">
+            <button
+              type="button"
+              class="nav-pill-btn active"
+              data-nav="dashboard"
+              aria-current="page"
+            >
+              <span class="idx">01</span><span data-i18n="dashboard">Dashboard</span>
+            </button>
+            <button type="button" class="nav-pill-btn" data-nav="projects">
+              <span class="idx">02</span><span data-i18n="projects">Projects</span>
+            </button>
+            <button type="button" class="nav-pill-btn" data-nav="contact">
+              <span class="idx">03</span><span data-i18n="contact">Contact</span>
+            </button>
+          </nav>
+
+          <div style="display: flex; align-items: center; gap: 10px">
+            <button
+              type="button"
+              id="language-toggle"
+              class="language-toggle"
+              aria-label="Cambiar idioma a inglés"
+              title="Cambiar idioma a inglés"
+            >
+              <span>EN</span>
+            </button>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="theme-toggle"
+              aria-label="Cambiar a modo claro"
+              title="Cambiar tema"
+            >
+              <svg
+                class="moon-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M20.4 15.1A8.5 8.5 0 0 1 8.9 3.6 8.5 8.5 0 1 0 20.4 15.1Z" />
+              </svg>
+              <svg
+                class="sun-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="3.5" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42" />
+              </svg>
+            </button>
+            <button
+              type="button"
+              id="menu-toggle"
+              class="menu-toggle"
+              aria-expanded="false"
+              aria-controls="mobile-nav"
+              aria-label="Abrir menú"
+              data-i18n-aria="openMenu"
+            >
+              ☰
+            </button>
+          </div>
+        </div>
+
+        <nav id="mobile-nav" class="mobile-nav" aria-label="Navegación móvil" data-i18n-aria="mobileNavigation">
+          <button
+            type="button"
+            class="mobile-nav-btn active"
+            data-nav="dashboard"
+            aria-current="page"
+          >
+            <span>
+              <strong style="color: var(--accent); font-family: var(--font-mono)">01</strong>
+              <span data-i18n="dashboard">Dashboard</span>
+            </span>
+            <span class="mobile-indicator">●</span>
+          </button>
+          <button type="button" class="mobile-nav-btn" data-nav="projects">
+            <span>
+              <strong style="color: var(--accent); font-family: var(--font-mono)">02</strong>
+              <span data-i18n="projects">Projects</span>
+            </span>
+            <span class="mobile-indicator">→</span>
+          </button>
+          <button type="button" class="mobile-nav-btn" data-nav="contact">
+            <span>
+              <strong style="color: var(--accent); font-family: var(--font-mono)">03</strong>
+              <span data-i18n="contact">Contact</span>
+            </span>
+            <span class="mobile-indicator">→</span>
+          </button>
+        </nav>
+      </header>
+
+      <main class="container">
+        <!-- 01 DASHBOARD -->
+        <section
+          id="section-dashboard"
+          class="section active"
+          aria-label="Dashboard"
+          data-i18n-aria="dashboard"
+        >
+          <div class="dashboard-wrap">
+            <div
+              style="
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                align-items: center;
+                gap: 12px;
+              "
+            >
+              <div class="status-pill">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span data-i18n="availability">
+                  Disponible para nuevos proyectos y colaboraciones
+                </span>
+              </div>
+              <div style="display: inline-flex; align-items: center; gap: 8px">
+                <span
+                  style="
+                    font-family: var(--font-mono);
+                    font-size: 12px;
+                    letter-spacing: 0.16em;
+                    color: var(--dim);
+                  "
+                >
+                  PORTFOLIO
+                </span>
+              </div>
+            </div>
+
+            <div class="dashboard-content">
+              <div class="identity-row">
+                <div class="avatar-wrap">
+                  <div class="avatar-glow" aria-hidden="true"></div>
+                  <svg
+                    class="avatar-ring"
+                    viewBox="0 0 100 100"
+                    aria-hidden="true"
+                  >
+                    <circle
+                      cx="50"
+                      cy="50"
+                      r="48"
+                      fill="none"
+                      stroke="rgba(255,255,255,0.08)"
+                      stroke-width="1"
+                    />
+                    <circle
+                      cx="50"
+                      cy="50"
+                      r="48"
+                      fill="none"
+                      stroke="#22D3EE"
+                      stroke-width="1.3"
+                      stroke-dasharray="68 234"
+                      stroke-linecap="round"
+                      opacity="0.72"
+                    />
+                  </svg>
+                  <div class="avatar-frame">
+                    <img
+                      id="avatar-img"
+                      alt="Foto de perfil de Victor Reynoso"
+                      data-i18n-alt="profilePhoto"
+                    />
+                    <div id="avatar-fallback" class="avatar-fallback">
+                      <span>VR</span>
+                    </div>
+                  </div>
+                  <span class="avatar-dot" aria-hidden="true"></span>
+                </div>
+
+                <div class="identity-meta">
+                  <div class="eyebrow" style="margin-bottom: 0" data-i18n="identity">
+                    Identidad profesional
+                  </div>
+                  <div class="verified-handle">
+                    <a
+                      href="https://www.instagram.com/numedev"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Abrir Instagram de @numedev"
+                      data-i18n-aria="openInstagram"
+                      >@numedev</a
+                    >
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="16"
+                      height="16"
+                      fill="none"
+                      role="img"
+                      aria-label="Perfil verificado"
+                      data-i18n-aria="verifiedProfile"
+                      style="flex-shrink: 0"
+                    >
+                      <title>Perfil verificado</title>
+                      <path
+                        d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.34 2.19c-1.39-.46-2.9-.2-3.91.81s-1.27 2.52-.81 3.91C2.63 9.33 1.75 10.57 1.75 12s.88 2.67 2.19 3.34c-.46 1.39-.2 2.9.81 3.91s2.52 1.27 3.91.81c.66 1.31 1.91 2.19 3.34 2.19s2.67-.88 3.34-2.19c1.39.46 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34Z"
+                        fill="#0099EB"
+                      />
+                      <path
+                        d="m8.8 12.2 2.1 2.1 4.3-4.5"
+                        stroke="#FFFFFF"
+                        stroke-width="2.1"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <h1
+                id="hero-name"
+                class="hero-name"
+                aria-label="Victor Reynoso"
+                data-i18n-aria="heroName"
+              ></h1>
+
+              <div class="typewriter-row" aria-label="Software Developer" data-i18n-aria="softwareDeveloper">
+                <span class="typewriter-prefix" aria-hidden="true">&gt;_</span>
+                <span id="typewriter-text" aria-hidden="true"></span>
+                <span class="typewriter-cursor" aria-hidden="true"></span>
+              </div>
+
+              <div class="hero-actions">
+                <button type="button" class="btn-primary" data-nav="projects">
+                  <span data-i18n="exploreProjects">Explorar Projects</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="btn-secondary" data-nav="contact">
+                  <span style="color: var(--accent)" aria-hidden="true">✉</span>
+                  <span data-i18n="goToContact">Ir a Contact</span>
+                </button>
+              </div>
+
+              <div class="social-row">
+                <span class="social-label" data-i18n="social">Social</span>
+                <span class="social-line" aria-hidden="true"></span>
+                <ul
+                  class="social-list"
+                  aria-label="Redes sociales de Victor Reynoso"
+                  data-i18n-aria="socialLinks"
+                >
+                  <li>
+                    <a
+                      href="https://github.com/reynosomena"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-link"
+                      aria-label="GitHub de Victor Reynoso"
+                      data-i18n-aria="githubVictor"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="16"
+                        height="16"
+                        fill="currentColor"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                        />
+                      </svg>
+                      <span>GitHub</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.linkedin.com/in/reynosomena/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-link"
+                      aria-label="LinkedIn de Victor Reynoso"
+                      data-i18n-aria="linkedinVictor"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="16"
+                        height="16"
+                        fill="currentColor"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"
+                        />
+                      </svg>
+                      <span>LinkedIn</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.instagram.com/numedev"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="social-link"
+                      aria-label="Instagram de Victor Reynoso"
+                      data-i18n-aria="instagramVictor"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="16"
+                        height="16"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.9"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <rect
+                          x="2"
+                          y="2"
+                          width="20"
+                          height="20"
+                          rx="5"
+                          ry="5"
+                        />
+                        <path
+                          d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                        />
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                      </svg>
+                      <span>Instagram</span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="dashboard-meta">
+              <span class="line-travel" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="about-section">
+            <div class="eyebrow" style="color: var(--accent)" data-i18n="aboutEyebrow">
+              Sobre mí
+            </div>
+
+            <div class="about-grid">
+              <div class="about-copy">
+                <p class="lead" data-i18n-html="aboutLead">
+                  Me especializo en <strong>HTML, CSS y Python</strong>,
+                  tecnologías con las que desarrollo soluciones funcionales,
+                  interfaces modernas y experiencias web intuitivas. Cuento con
+                  certificaciones de
+                  <strong>
+                    Google en HTML y CSS, Microsoft en Python y Cisco en IT
+                    Essentials
+                  </strong>
+                  .
+                </p>
+                <p data-i18n-html="aboutLearning">
+                  Actualmente estoy ampliando mis conocimientos en
+                  <strong>React Native y Expo</strong>, enfocado en el
+                  desarrollo de aplicaciones móviles modernas y multiplataforma.
+                </p>
+                <p data-i18n="aboutGoal">
+                  Mi objetivo es evolucionar constantemente como desarrollador,
+                  dominar nuevas tecnologías y convertir ideas en soluciones
+                  digitales que generen impacto.
+                </p>
+                <blockquote class="motto-quote" data-i18n="motto">
+                  La tecnología es mi herramienta. La innovación, mi motivación.
+                  El código, mi lenguaje.
+                </blockquote>
+              </div>
+
+              <aside class="about-cards">
+                <div class="panel">
+                  <div class="mini-label" data-i18n="specialization">Especialización</div>
+                  <ul class="tech-list" style="margin-top: 0">
+                    <li class="tech-chip">
+                      <svg class="tech-icon" viewBox="0 0 128 128" aria-hidden="true">
+                        <path fill="#E44D26" d="M19.037 113.876 9.032 1.661h109.936l-10.016 112.198-45.019 12.48z" />
+                        <path fill="#F16529" d="m64 116.8 36.378-10.086 8.559-95.878H64z" />
+                        <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z" />
+                        <path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z" />
+                      </svg>
+                      <span>HTML</span>
+                    </li>
+                    <li class="tech-chip">
+                      <svg class="tech-icon" viewBox="0 0 128 128" aria-hidden="true">
+                        <path fill="#1572B6" d="M18.814 114.123 8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z" />
+                        <path fill="#33A9DC" d="m64.001 117.062 36.559-10.136 8.601-96.354h-45.16v106.49z" />
+                        <path fill="#fff" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114h-30.95V51.429z" />
+                        <path fill="#EBEBEB" d="m64.083 87.349-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z" />
+                        <path fill="#fff" d="m81.127 64.675-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z" />
+                        <path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711h16.447z" />
+                      </svg>
+                      <span>CSS</span>
+                    </li>
+                    <li class="tech-chip">
+                      <svg class="tech-icon" viewBox="0 0 128 128" aria-hidden="true">
+                        <defs>
+                          <linearGradient id="profile-python-blue" x1="70.252" y1="1237.476" x2="170.659" y2="1151.089" gradientUnits="userSpaceOnUse" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)">
+                            <stop offset="0" stop-color="#5A9FD4" />
+                            <stop offset="1" stop-color="#306998" />
+                          </linearGradient>
+                          <linearGradient id="profile-python-yellow" x1="209.474" y1="1098.811" x2="173.62" y2="1149.537" gradientUnits="userSpaceOnUse" gradientTransform="matrix(.563 0 0 -.568 -29.215 707.817)">
+                            <stop offset="0" stop-color="#FFD43B" />
+                            <stop offset="1" stop-color="#FFE873" />
+                          </linearGradient>
+                          <radialGradient id="profile-python-shadow" cx="1825.678" cy="444.45" r="26.743" gradientTransform="matrix(0 -.24 -1.055 0 532.979 557.576)" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#B8B8B8" stop-opacity=".498" />
+                            <stop offset="1" stop-color="#7F7F7F" stop-opacity="0" />
+                          </radialGradient>
+                        </defs>
+                        <path fill="url(#profile-python-blue)" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037 9.557c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z" transform="translate(0 10.26)" />
+                        <path fill="url(#profile-python-yellow)" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z" transform="translate(0 10.26)" />
+                        <path fill="url(#profile-python-shadow)" opacity=".444" d="M97.309 119.597c0 3.543-14.816 6.416-33.091 6.416-18.276 0-33.092-2.873-33.092-6.416 0-3.544 14.815-6.417 33.092-6.417 18.275 0 33.091 2.872 33.091 6.417z" />
+                      </svg>
+                      <span>Python</span>
+                    </li>
+                  </ul>
+
+                  <div class="mini-label" style="margin-top: 22px">
+                    <span data-i18n="inProgress">En formación activa</span>
+                    <span class="dot-cyan" aria-hidden="true"></span>
+                  </div>
+                  <ul class="tech-list" style="margin-top: 0">
+                    <li class="chip-accent">
+                      <svg class="tech-icon" viewBox="0 0 128 128" aria-hidden="true">
+                        <path fill="#61DAFB" d="M37.965 6.934c-2.12.072-4.14.588-5.965 1.64-3.648 2.106-5.826 5.97-6.805 10.543-.978 4.574-.875 10.013.1 16.1.376 2.347.926 4.815 1.562 7.338-2.503.71-4.916 1.47-7.136 2.318-5.76 2.2-10.52 4.83-13.992 7.965C2.256 55.972 0 59.788 0 64c0 4.212 2.256 8.03 5.729 11.164C9.2 78.3 13.96 80.93 19.72 83.13c2.22.848 4.633 1.606 7.136 2.317-.636 2.523-1.186 4.991-1.562 7.337-.975 6.09-1.076 11.527-.098 16.1.98 4.575 3.155 8.438 6.803 10.544s8.08 2.06 12.531.62c4.45-1.44 9.11-4.247 13.895-8.136 1.844-1.498 3.707-3.206 5.575-5.02 1.866 1.814 3.73 3.522 5.574 5.02 4.784 3.89 9.442 6.697 13.893 8.137 4.45 1.44 8.885 1.485 12.533-.62 3.648-2.107 5.826-5.97 6.805-10.544.978-4.574.873-10.012-.102-16.1-.376-2.347-.924-4.815-1.56-7.338 2.503-.71 4.916-1.47 7.136-2.317 5.76-2.199 10.52-4.83 13.992-7.965C125.744 72.03 128 68.212 128 64s-2.256-8.028-5.729-11.162c-3.472-3.134-8.232-5.766-13.992-7.965-2.22-.847-4.631-1.608-7.134-2.318.636-2.523 1.184-4.992 1.56-7.338.975-6.087 1.076-11.526.098-16.1-.978-4.575-3.154-8.437-6.803-10.543-3.648-2.105-8.08-2.06-12.531-.62-4.45 1.44-9.11 4.248-13.895 8.136-1.844 1.5-3.71 3.208-5.577 5.022-1.867-1.813-3.73-3.523-5.574-5.022-4.783-3.888-9.439-6.698-13.889-8.138-2.226-.72-4.448-1.09-6.57-1.02zm.256 5.545c1.33-.038 2.854.207 4.6.77 3.49 1.13 7.675 3.57 12.093 7.16 1.702 1.382 3.443 2.982 5.197 4.69-3.664 3.96-7.298 8.463-10.814 13.434-6.063.56-11.78 1.456-17.043 2.65-.6-2.374-1.116-4.68-1.463-6.847-.9-5.62-.92-10.465-.152-14.053.767-3.587 2.202-5.767 4.144-6.888.971-.56 2.108-.88 3.438-.916zm51.559 0c1.33.037 2.467.355 3.438.916 1.942 1.12 3.377 3.3 4.144 6.887.768 3.587.75 8.433-.15 14.054-.347 2.165-.862 4.474-1.463 6.846-5.262-1.193-10.98-2.09-17.045-2.649-3.516-4.97-7.152-9.474-10.816-13.435 1.754-1.707 3.497-3.308 5.199-4.69 4.418-3.592 8.603-6.028 12.094-7.158 1.745-.564 3.27-.808 4.6-.77zM64 29.102a123.445 123.445 0 0 1 7.44 8.926c-2.444-.11-4.917-.184-7.44-.184-2.522 0-4.995.073-7.44.184A123.44 123.44 0 0 1 64 29.102zm0 14.308c3.985 0 7.87.157 11.634.44a154.962 154.962 0 0 1 6.199 9.853A154.967 154.967 0 0 1 87.267 64a155.063 155.063 0 0 1-5.434 10.295 155.064 155.064 0 0 1-6.2 9.856c-3.763.283-7.648.441-11.632.441a155.301 155.301 0 0 1-11.638-.44 155.034 155.034 0 0 1-6.197-9.857 154.937 154.937 0 0 1-5.434-10.293 155.031 155.031 0 0 1 5.436-10.297 155.107 155.107 0 0 1 6.2-9.855 155.16 155.16 0 0 1 11.632-.44zm-18.773 1.163a164.291 164.291 0 0 0-3.88 6.35 164.27 164.27 0 0 0-3.56 6.534 123.471 123.471 0 0 1-4.012-10.906c3.59-.8 7.412-1.47 11.452-1.978zm37.547 0a123.501 123.501 0 0 1 11.452 1.978 123.463 123.463 0 0 1-4.012 10.908 164.214 164.214 0 0 0-3.56-6.537 164.291 164.291 0 0 0-3.88-6.35zm-54.409 3.341c1.598 5.154 3.681 10.554 6.23 16.084-2.55 5.532-4.63 10.934-6.23 16.088-2.355-.665-4.61-1.374-6.66-2.156-5.319-2.03-9.524-4.438-12.248-6.898-2.723-2.458-3.893-4.79-3.893-7.033 0-2.242 1.17-4.572 3.893-7.03 2.724-2.46 6.93-4.867 12.248-6.897 2.05-.783 4.305-1.493 6.66-2.159zm71.27 0c2.356.666 4.612 1.376 6.66 2.16 5.32 2.03 9.525 4.436 12.249 6.895 2.723 2.46 3.893 4.79 3.893 7.031 0 2.243-1.17 4.575-3.893 7.033-2.724 2.46-6.93 4.866-12.248 6.897-2.05.782-4.307 1.49-6.662 2.156-1.598-5.153-3.68-10.553-6.227-16.084 2.549-5.532 4.63-10.933 6.229-16.088zM64 52.592A11.41 11.41 0 0 0 52.592 64a11.41 11.41 0 0 0 11.409 11.408A11.41 11.41 0 0 0 75.409 64 11.41 11.41 0 0 0 64 52.592Zm26.214 17.951a123.521 123.521 0 0 1 4.01 10.908c-3.588.8-7.41 1.471-11.448 1.98a164.295 164.295 0 0 0 3.877-6.353 164.27 164.27 0 0 0 3.56-6.535zm-52.427.002a164.17 164.17 0 0 0 3.56 6.533 165.81 165.81 0 0 0 3.88 6.352 123.431 123.431 0 0 1-11.452-1.979 123.474 123.474 0 0 1 4.012-10.906zM32.252 86.82c5.262 1.192 10.98 2.087 17.045 2.646 3.516 4.973 7.152 9.477 10.816 13.44-1.754 1.705-3.495 3.305-5.197 4.69-4.418 3.59-8.607 6.03-12.098 7.16-3.49 1.128-6.095.973-8.037-.148-1.942-1.122-3.375-3.3-4.142-6.887-.768-3.588-.749-8.433.152-14.056.347-2.165.86-4.473 1.461-6.845zm63.495 0c.6 2.372 1.116 4.68 1.463 6.845.9 5.623.92 10.468.152 14.056-.767 3.588-2.202 5.767-4.144 6.89-1.942 1.12-4.546 1.273-8.037.143-3.491-1.13-7.676-3.57-12.094-7.16-1.701-1.383-3.444-2.983-5.197-4.69 3.664-3.96 7.298-8.466 10.814-13.438 6.063-.559 11.78-1.454 17.043-2.646zM56.56 89.972a164.301 164.301 0 0 0 7.441.186 164.301 164.301 0 0 0 7.442-.186 123.436 123.436 0 0 1-7.442 8.93 123.432 123.432 0 0 1-7.44-8.93z" />
+                      </svg>
+                      <span>React Native</span>
+                    </li>
+                    <li class="chip-accent">
+                      <svg class="tech-icon expo-icon" viewBox="0 0 128 128" aria-hidden="true">
+                        <path fill="currentColor" d="M60.654 48.883c1.051-1.534 2.197-1.727 3.127-1.727s2.475.193 3.527 1.727C75.556 60.12 89.173 82.512 99.22 99.035c6.555 10.767 11.586 19.043 12.622 20.095 3.874 3.952 9.189 1.489 12.278-2.995 3.039-4.412 3.88-7.512 3.88-10.817 0-2.253-44.052-83.515-48.486-90.28C75.25 8.534 73.856 6.89 66.56 6.89h-5.469c-7.28 0-8.331 1.644-12.599 8.148C44.058 21.803 0 103.065 0 105.313c0 3.31.847 6.41 3.892 10.822 3.088 4.484 8.403 6.947 12.278 2.99 1.03-1.053 6.061-9.323 12.615-20.095 10.047-16.518 23.62-38.91 31.874-50.153z" />
+                      </svg>
+                      <span>Expo</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="panel">
+                  <div class="mini-label" data-i18n="certifications">Certificaciones</div>
+                  <ul class="cert-list">
+                    <li class="cert-item">
+                      <span class="cert-issuer">Google</span>
+                      <span class="cert-title" data-i18n="certHtmlCss">HTML y CSS</span>
+                    </li>
+                    <li class="cert-item">
+                      <span class="cert-issuer">Microsoft</span>
+                      <span class="cert-title">Python</span>
+                    </li>
+                    <li class="cert-item">
+                      <span class="cert-issuer">Cisco</span>
+                      <span class="cert-title" data-i18n="certItEssentials">IT Essentials</span>
+                    </li>
+                  </ul>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02 PROJECTS -->
+        <section
+          id="section-projects"
+          class="section section-page"
+          aria-label="Projects"
+          data-i18n-aria="projects"
+        >
+          <div class="eyebrow" style="color: var(--accent)">
+            <span data-i18n="projectsEyebrow">02 // Portafolio</span>
+          </div>
+          <h1 class="section-title" data-i18n="projects">Projects</h1>
+          <p class="section-desc" data-i18n="projectsDescription">
+            Sistemas y experiencias web desarrolladas con foco en arquitectura
+            limpia, detalle visual y rendimiento.
+          </p>
+
+          <article class="project-card">
+            <div class="project-body">
+              <div>
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    font-family: var(--font-mono);
+                    font-size: 11px;
+                    margin-bottom: 12px;
+                  "
+                >
+                  <span style="color: var(--accent); letter-spacing: 0.16em"
+                    >PRJ // 001</span
+                  >
+                  <span
+                    style="
+                      color: var(--emerald);
+                      border: 1px solid rgba(52, 211, 153, 0.28);
+                      background: rgba(52, 211, 153, 0.08);
+                      padding: 2px 9px;
+                      border-radius: 999px;
+                    "
+                  >
+                    <span data-i18n="production">En producción · 2026</span>
+                  </span>
+                </div>
+                <h2
+                  style="
+                    margin: 0;
+                    font-family: var(--font-display);
+                    font-size: 26px;
+                  "
+                  data-i18n="projectTitle"
+                >
+                  Portfolio Personal
+                </h2>
+                <p
+                  data-i18n="projectDescription"
+                  style="
+                    margin: 12px 0 0;
+                    color: var(--text);
+                    font-size: 15px;
+                    line-height: 1.65;
+                  "
+                >
+                  Diseño y desarrollo de un portafolio personal moderno,
+                  minimalista e interactivo, enfocado en presentar mi identidad
+                  profesional y mis proyectos tecnológicos.
+                </p>
+
+                <div
+                  style="
+                    margin-top: 20px;
+                    font-family: var(--font-mono);
+                    font-size: 11px;
+                    color: var(--dim);
+                    letter-spacing: 0.14em;
+                  "
+                >
+                  <span data-i18n="technologies">TECNOLOGÍAS</span>
+                </div>
+                <ul class="tech-list">
+                  <li class="tech-chip">
+                    <svg class="tech-icon" viewBox="0 0 128 128" aria-hidden="true">
+                      <path fill="#E44D26" d="M19.037 113.876 9.032 1.661h109.936l-10.016 112.198-45.019 12.48z" />
+                      <path fill="#F16529" d="m64 116.8 36.378-10.086 8.559-95.878H64z" />
+                      <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z" />
+                      <path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z" />
+                    </svg>
+                    <span>HTML5</span>
+                  </li>
+                  <li class="tech-chip">
+                    <svg class="tech-icon" viewBox="0 0 128 128" aria-hidden="true">
+                      <path fill="#1572B6" d="M18.814 114.123 8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z" />
+                      <path fill="#33A9DC" d="m64.001 117.062 36.559-10.136 8.601-96.354h-45.16v106.49z" />
+                      <path fill="#fff" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114h-30.95V51.429z" />
+                      <path fill="#EBEBEB" d="m64.083 87.349-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z" />
+                      <path fill="#fff" d="m81.127 64.675-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z" />
+                      <path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711h16.447z" />
+                    </svg>
+                    <span>CSS3</span>
+                  </li>
+                  <li class="tech-chip">
+                    <svg class="tech-icon" viewBox="0 0 128 128" aria-hidden="true">
+                      <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z" />
+                      <path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z" />
+                    </svg>
+                    <span>JavaScript</span>
+                  </li>
+                  <li class="tech-chip">
+                    <svg class="tech-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="#FFB13B" d="M12 0c-1.497 0-2.749.965-3.248 2.17a3.45 3.45 0 0 0-.238 1.416 3.459 3.459 0 0 0-1.168-.834 3.508 3.508 0 0 0-1.463-.256 3.513 3.513 0 0 0-2.367 1.02c-1.06 1.058-1.263 2.625-.764 3.83.179.432.47.82.82 1.154a3.49 3.49 0 0 0-1.402.252C.965 9.251 0 10.502 0 12c0 1.497.965 2.749 2.17 3.248.437.181.924.25 1.414.236-.357.338-.65.732-.832 1.17-.499 1.205-.295 2.772.764 3.83 1.058 1.06 2.625 1.263 3.83.764.437-.181.83-.476 1.168-.832-.014.49.057.977.238 1.414C9.251 23.035 10.502 24 12 24c1.497 0 2.749-.965 3.248-2.17a3.45 3.45 0 0 0 .238-1.416c.338.356.73.653 1.168.834 1.205.499 2.772.295 3.83-.764 1.06-1.058 1.263-2.625.764-3.83a3.459 3.459 0 0 0-.834-1.168 3.45 3.45 0 0 0 1.416-.238C23.035 14.749 24 13.498 24 12c0-1.497-.965-2.749-2.17-3.248a3.455 3.455 0 0 0-1.414-.236c.357-.338.65-.732.832-1.17.499-1.205.295-2.772-.764-3.83a3.513 3.513 0 0 0-2.367-1.02 3.508 3.508 0 0 0-1.463.256c-.437.181-.83.475-1.168.832a3.45 3.45 0 0 0-.238-1.414C14.749.965 13.498 0 12 0zm-.041 1.613a1.902 1.902 0 0 1 1.387 3.246v3.893L16.098 6A1.902 1.902 0 1 1 18 7.902l-2.752 2.752h3.893a1.902 1.902 0 1 1 0 2.692h-3.893L18 16.098A1.902 1.902 0 1 1 16.098 18l-2.752-2.752v3.893a1.902 1.902 0 1 1-2.692 0v-3.893L7.902 18A1.902 1.902 0 1 1 6 16.098l2.752-2.752H4.859a1.902 1.902 0 1 1 0-2.692h3.893L6 7.902A1.902 1.902 0 1 1 7.902 6l2.752 2.752V4.859a1.902 1.902 0 0 1 1.305-3.246z" />
+                    </svg>
+                    <span>SVG</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 12px;
+                  border-top: 1px solid var(--border);
+                  padding-top: 20px;
+                "
+              >
+                <button
+                  type="button"
+                  class="btn-primary"
+                  style="padding: 10px 16px"
+                  data-nav="dashboard"
+                >
+                  <span data-i18n="visitProject">Visitar proyecto</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+                <button
+                  type="button"
+                  class="btn-disabled"
+                  disabled
+                  aria-disabled="true"
+                  title="Enlace de repositorio pendiente de configurar"
+                  data-i18n-title="repositoryPending"
+                >
+                  <span data-i18n="githubPending">GitHub (enlace pendiente)</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- 03 CONTACT -->
+        <section
+          id="section-contact"
+          class="section section-page"
+          aria-label="Contact"
+          data-i18n-aria="contact"
+        >
+          <div class="eyebrow" style="color: var(--accent)" data-i18n="contactEyebrow">
+            03 // Contacto
+          </div>
+          <h1 class="section-title" data-i18n="contact">Contact</h1>
+          <p class="section-desc" data-i18n="contactDescription">
+            ¿Tienes un proyecto, propuesta técnica o colaboración en mente? Envía
+            un mensaje directo a Victor Reynoso.
+          </p>
+
+          <div class="contact-grid">
+            <aside class="panel">
+              <div
+                style="
+                  font-family: var(--font-mono);
+                  font-size: 11px;
+                  letter-spacing: 0.16em;
+                  color: var(--accent);
+                  margin-bottom: 12px;
+                "
+              >
+                <span data-i18n="directChannel">CANAL DIRECTO</span>
+              </div>
+              <h2
+                data-i18n="contactHeading"
+                style="
+                  margin: 0;
+                  font-family: var(--font-display);
+                  font-size: 20px;
+                "
+              >
+                Hablemos de ingeniería y producto
+              </h2>
+              <p
+                data-i18n="contactDetails"
+                style="
+                  margin: 12px 0 0;
+                  font-size: 14px;
+                  line-height: 1.65;
+                  color: var(--muted);
+                "
+              >
+                Respondo consultas sobre desarrollo web, Python, aplicaciones
+                móviles con React Native y colaboraciones tecnológicas.
+              </p>
+              <div
+                data-i18n="previewNotice"
+                style="
+                  margin-top: 22px;
+                  border-top: 1px solid var(--border);
+                  padding-top: 18px;
+                  font-size: 12.5px;
+                  color: var(--muted);
+                "
+              >
+                ● Modo Preview local: el formulario valida los campos en vivo y
+                no simula envíos exitosos sin backend conectado.
+              </div>
+            </aside>
+
+            <div class="panel">
+              <form id="contact-form" class="form-grid" novalidate>
+                <div class="form-two">
+                  <div>
+                    <label for="f-name"
+                      ><span data-i18n="fullName">Nombre completo</span>
+                      <span style="color: var(--accent)">*</span></label
+                    >
+                    <input
+                      id="f-name"
+                      name="fullName"
+                      class="input"
+                      type="text"
+                      autocomplete="name"
+                      placeholder="Ej. Laura Martínez"
+                      data-i18n-placeholder="namePlaceholder"
+                    />
+                    <p id="err-name" class="error-msg" aria-live="polite"></p>
+                  </div>
+                  <div>
+                    <label for="f-email"
+                      ><span data-i18n="email">Correo electrónico</span>
+                      <span style="color: var(--accent)">*</span></label
+                    >
+                    <input
+                      id="f-email"
+                      name="email"
+                      class="input"
+                      type="email"
+                      autocomplete="email"
+                      placeholder="nombre@empresa.com"
+                      data-i18n-placeholder="emailPlaceholder"
+                    />
+                    <p id="err-email" class="error-msg" aria-live="polite"></p>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="f-subject"
+                    ><span data-i18n="subject">Asunto</span> <span style="color: var(--accent)">*</span></label
+                  >
+                  <input
+                    id="f-subject"
+                    name="subject"
+                    class="input"
+                    type="text"
+                    placeholder="Propuesta de proyecto o consulta técnica"
+                    data-i18n-placeholder="subjectPlaceholder"
+                  />
+                  <p id="err-subject" class="error-msg" aria-live="polite"></p>
+                </div>
+
+                <div>
+                  <label for="f-message"
+                    ><span data-i18n="message">Mensaje</span> <span style="color: var(--accent)">*</span></label
+                  >
+                  <textarea
+                    id="f-message"
+                    name="message"
+                    class="textarea"
+                    rows="5"
+                    placeholder="Cuéntame los objetivos, contexto técnico o plazos estimados..."
+                    data-i18n-placeholder="messagePlaceholder"
+                  ></textarea>
+                  <p id="err-message" class="error-msg" aria-live="polite"></p>
+                </div>
+
+                <div
+                  id="form-notice"
+                  class="notice"
+                  style="display: none"
+                  role="alert"
+                >
+                  <span>⚠</span>
+                  <span data-i18n-html="formNotice">
+                    Validación correcta. En este archivo HTML estático no hay
+                    backend conectado; conecta un endpoint (ej. Formspree,
+                    Resend o <code>VITE_CONTACT_ENDPOINT</code>) para habilitar
+                    el envío real.
+                  </span>
+                </div>
+
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    flex-wrap: wrap;
+                    gap: 12px;
+                  "
+                >
+                  <span
+                    style="
+                      font-family: var(--font-mono);
+                      font-size: 11px;
+                      color: var(--dim);
+                    "
+                    ><span data-i18n="requiredFields">* Campos obligatorios</span></span
+                  >
+                  <button type="submit" class="btn-primary">
+                    <span data-i18n="sendMessage">Enviar mensaje</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div
+            style="
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              gap: 10px;
+            "
+          >
+            <span class="numedev-logo" style="gap: 7px">
+              <img
+                class="numedev-mark"
+                src="assets/images/numedev.png"
+                alt=""
+                width="24"
+                height="22"
+                aria-hidden="true"
+              />
+              <span class="numedev-wordmark" style="font-size: 15px">
+                <span class="nume">nume</span><span class="dev">dev</span>
+              </span>
+            </span>
+            <span>·</span>
+            <span>© <span id="year"></span> Victor Reynoso</span>
+            <span>·</span>
+            <span style="font-family: var(--font-mono); font-size: 11px"
+              data-i18n="softwareDeveloper">Software Developer</span
+            >
+          </div>
+          <div class="footer-links">
+            <button
+              type="button"
+              class="footer-link active"
+              data-nav="dashboard"
+              aria-current="page"
+            >
+              <span data-i18n="dashboard">Dashboard</span>
+            </button>
+            <button type="button" class="footer-link" data-nav="projects">
+              <span data-i18n="projects">Projects</span>
+            </button>
+            <button type="button" class="footer-link" data-nav="contact">
+              <span data-i18n="contact">Contact</span>
+            </button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
