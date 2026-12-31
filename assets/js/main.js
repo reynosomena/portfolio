@@ -53,12 +53,6 @@
           contactEyebrow: "03 // Contacto",
           contactDescription:
             "¿Tienes un proyecto, propuesta técnica o colaboración en mente? Envía un mensaje directo a Victor Reynoso.",
-          directChannel: "CANAL DIRECTO",
-          contactHeading: "Hablemos de ingeniería y producto",
-          contactDetails:
-            "Respondo consultas sobre desarrollo web, Python, aplicaciones móviles con React Native y colaboraciones tecnológicas.",
-          previewNotice:
-            "● Modo de vista previa local: el formulario valida los campos en vivo y no simula envíos exitosos sin un backend conectado.",
           fullName: "Nombre completo",
           namePlaceholder: "Ej. Laura Martínez",
           email: "Correo electrónico",
@@ -136,12 +130,6 @@
           contactEyebrow: "03 // Contact",
           contactDescription:
             "Have a project, technical proposal, or collaboration in mind? Send Victor Reynoso a message.",
-          directChannel: "DIRECT CHANNEL",
-          contactHeading: "Let's talk engineering and product",
-          contactDetails:
-            "I welcome inquiries about web development, Python, React Native mobile apps, and technology collaborations.",
-          previewNotice:
-            "● Local preview mode: the form validates fields live and does not simulate successful submissions without a connected backend.",
           fullName: "Full name",
           namePlaceholder: "e.g. Laura Martinez",
           email: "Email address",
