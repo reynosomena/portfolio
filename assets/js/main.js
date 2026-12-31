@@ -48,8 +48,6 @@
             "Diseño y desarrollo de un portafolio personal moderno, minimalista e interactivo, enfocado en presentar mi identidad profesional y mis proyectos tecnológicos.",
           technologies: "TECNOLOGÍAS",
           visitProject: "Visitar proyecto",
-          repositoryPending: "Enlace al repositorio pendiente de configurar",
-          githubPending: "GitHub (enlace pendiente)",
           contactEyebrow: "03 // Contacto",
           contactDescription:
             "¿Tienes un proyecto, propuesta técnica o colaboración en mente? Envía un mensaje directo a Victor Reynoso.",
@@ -125,8 +123,6 @@
             "Design and development of a modern, minimalist, interactive personal portfolio focused on presenting my professional identity and technology projects.",
           technologies: "TECHNOLOGIES",
           visitProject: "View project",
-          repositoryPending: "Repository link not configured yet",
-          githubPending: "GitHub (link pending)",
           contactEyebrow: "03 // Contact",
           contactDescription:
             "Have a project, technical proposal, or collaboration in mind? Send Victor Reynoso a message.",
