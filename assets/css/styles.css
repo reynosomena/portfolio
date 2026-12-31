@@ -797,7 +797,6 @@
         min-height: 1.5em;
       }
       #typewriter-text {
-        min-width: 20ch;
         white-space: pre;
       }
       .typewriter-prefix {
