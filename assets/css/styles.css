@@ -1155,11 +1155,6 @@
         grid-template-columns: 1fr;
         gap: 28px;
       }
-      @media (min-width: 960px) {
-        .contact-grid {
-          grid-template-columns: 5fr 7fr;
-        }
-      }
       .panel {
         border-radius: 18px;
         border: 1px solid var(--border);
