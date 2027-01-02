@@ -1,7 +1,7 @@
       const languageToggle = document.getElementById("language-toggle");
       const languageTranslations = {
         es: {
-          pageTitle: "NUMEDEV — Victor Reynoso | Portafolio",
+          pageTitle: "numedev",
           metaDescription:
             "Portafolio de Victor Reynoso (@numedev) — Desarrollador de software especializado en HTML, CSS, Python, React Native y Expo.",
           brandLabel: "numedev — Ir al Inicio",
@@ -43,9 +43,13 @@
           projectsDescription:
             "Sistemas y experiencias web desarrolladas con foco en arquitectura limpia, detalle visual y rendimiento.",
           production: "En producción · 2026",
+          completed: "Terminado",
           projectTitle: "Portfolio Personal",
           projectDescription:
             "Diseño y desarrollo de un portafolio personal moderno, minimalista e interactivo, enfocado en presentar mi identidad profesional y mis proyectos tecnológicos.",
+          numoneyTitle: "Numoney",
+          numoneyDescription:
+            "Dashboard responsive de criptomonedas y conversor de divisas, con datos de mercado, watchlist y soporte para español e inglés.",
           technologies: "TECNOLOGÍAS",
           visitProject: "Visitar proyecto",
           contactEyebrow: "03 // Contacto",
@@ -76,7 +80,7 @@
           },
         },
         en: {
-          pageTitle: "NUMEDEV — Victor Reynoso | Portfolio",
+          pageTitle: "numedev",
           metaDescription:
             "Portfolio of Victor Reynoso (@numedev) — Software developer specializing in HTML, CSS, Python, React Native, and Expo.",
           brandLabel: "numedev — Go to Dashboard",
@@ -118,9 +122,13 @@
           projectsDescription:
             "Web systems and experiences built with a focus on clean architecture, visual detail, and performance.",
           production: "In production · 2026",
+          completed: "Completed",
           projectTitle: "Personal Portfolio",
           projectDescription:
             "Design and development of a modern, minimalist, interactive personal portfolio focused on presenting my professional identity and technology projects.",
+          numoneyTitle: "Numoney",
+          numoneyDescription:
+            "Responsive cryptocurrency dashboard and currency converter with market data, a watchlist, and Spanish and English support.",
           technologies: "TECHNOLOGIES",
           visitProject: "View project",
           contactEyebrow: "03 // Contact",

@@ -1089,6 +1089,22 @@
         color: var(--muted);
       }
 
+      .projects-grid {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+      .projects-grid .project-card {
+        margin-top: 0;
+      }
+      @media (max-width: 900px) {
+        .projects-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
       .project-card {
         margin-top: 40px;
         border-radius: 18px;
